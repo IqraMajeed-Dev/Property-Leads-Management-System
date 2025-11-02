@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --light-background: #ffffff;
+  --light-card: #f8fafc;
+  --light-text: #1e293b;
+  --light-subtext: #64748b;
+}
+
+.dark {
+  --dark-background: #0f172a;
+  --dark-card: #1e293b;
+  --dark-text: #f1f5f9;
+  --dark-subtext: #94a3b8;
+}
+
+.bg-light-background {
+  background-color: var(--light-background);
+}
+
+.bg-light-card {
+  background-color: var(--light-card);
+}
+
+.text-light-text {
+  color: var(--light-text);
+}
+
+.text-light-subtext {
+  color: var(--light-subtext);
+}
+
+.bg-dark-background {
+  background-color: var(--dark-background);
+}
+
+.bg-dark-card {
+  background-color: var(--dark-card);
+}
+
+.text-dark-text {
+  color: var(--dark-text);
+}
+
+.text-dark-subtext {
+  color: var(--dark-subtext);
+}
+
+.btn-primary {
+  background-color: #7c3aed;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #6d28d9;
+}
+
+.card {
+  background-color: var(--light-card);
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.dark .card {
+  background-color: var(--dark-card);
+  border-color: #374151;
+}
+
+.chart-container {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+}
+
+.recharts-wrapper {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.recharts-surface {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 768px) {
+  .mobile-hidden {
+    display: none;
+  }
+  
+  .mobile-full {
+    width: 100%;
+  }
+}
+
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+input, select, textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: white;
+  color: #1f2937;
+}
+
+.dark input, .dark select, .dark textarea {
+  background: #374151;
+  border-color: #4b5563;
+  color: #f9fafb;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+@media (max-width: 640px) {
+  .text-responsive {
+    font-size: 0.875rem;
+  }
+}
+.table-responsive {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}
+
+
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-enter {
+  animation: slideIn 0.2s ease-out;
+}
+
+@media (max-width: 768px) {
+  .touch-button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
